@@ -63,10 +63,10 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## API
 
-* [Hoppscotch](https://github.com/hoppscotch/hoppscotch) ⭐ 81,022 | 🐛 928 | 🌐 TypeScript | 📅 2026-11-30
-* [Cortex](https://github.com/cortex-docs/cortex) ⭐ 3,285 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-06 - Generates interactive or static API documentation, typed SDKs, and MCP servers from several API specification formats.
+* [Hoppscotch](https://github.com/hoppscotch/hoppscotch) ⭐ 81,032 | 🐛 931 | 🌐 TypeScript | 📅 2026-11-30
+* [Cortex](https://github.com/cortex-docs/cortex) ⭐ 3,284 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-06 - Generates interactive or static API documentation, typed SDKs, and MCP servers from several API specification formats.
 * [widdershins](https://github.com/Mermade/widdershins) ⭐ 1,579 | 🐛 89 | 🌐 JavaScript | 📅 2024-06-04
-* [OpenAPI 3 CLI](https://github.com/Redocly/openapi-cli) ⭐ 1,566 | 🐛 184 | 🌐 TypeScript | 📅 2026-11-30
+* [OpenAPI 3 CLI](https://github.com/Redocly/openapi-cli) ⭐ 1,567 | 🐛 189 | 🌐 TypeScript | 📅 2026-12-01
 * [Speccy](https://github.com/wework/speccy) ⭐ 836 | 🐛 83 | 🌐 JavaScript | 📅 2022-12-30
 * [swaggerui](https://github.com/flowchartsman/swaggerui) ⭐ 91 | 🐛 6 | 🌐 Go | 📅 2024-04-19
 * [Redoc-Editor](https://github.com/pointnet/redoc-editor) ⭐ 14 | 🐛 24 | 🌐 JavaScript | 📅 2023-01-04
@@ -99,16 +99,16 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Browser Testing
 
-* [Puppeteer](https://github.com/GoogleChrome/puppeteer) ⭐ 95,920 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-30
-* [Agent QA](https://github.com/vostride/agent-qa) ⭐ 829 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24 - Source-available natural-language browser testing with reusable execution memory, UI recovery, and run artifacts.
+* [Puppeteer](https://github.com/GoogleChrome/puppeteer) ⭐ 95,932 | 🐛 184 | 🌐 TypeScript | 📅 2026-12-01
+* [Agent QA](https://github.com/vostride/agent-qa) ⭐ 830 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - Source-available natural-language browser testing with reusable execution memory, UI recovery, and run artifacts.
 * [Nightwatch.js](https://nightwatchjs.org/)
 * [Playwright](https://playwright.dev/)
 * [Selenium](https://www.seleniumhq.org/)
 
 ## Editor
 
-* [Mark Text](https://github.com/marktext/marktext) ⭐ 64,528 | 🐛 309 | 🌐 TypeScript | 📅 2026-11-25
-* [Lapce](https://github.com/lapce/lapce) ⭐ 39,144 | 🐛 903 | 🌐 Rust | 📅 2026-11-29
+* [Mark Text](https://github.com/marktext/marktext) ⭐ 64,583 | 🐛 313 | 🌐 TypeScript | 📅 2026-12-01
+* [Lapce](https://github.com/lapce/lapce) ⭐ 39,148 | 🐛 903 | 🌐 Rust | 📅 2026-11-29
 * [DraftView Edit](https://www.draftview.app/edit) - Paste a GitHub or GitLab file URL to edit it in DraftView and submit it back as a pull request or merge request.
 * [HackMD](https://hackmd.io/)
 * [Markdown Pro](https://plugins.jetbrains.com/plugin/33400-markdown-pro) - Paid plugin for JetBrains IDEs that extends the bundled Markdown editor with MDX previews, table editing and documentation checks.
@@ -122,7 +122,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Feedback
 
-* [Papercups](https://github.com/papercups-io/papercups) ⭐ 6,118 | 🐛 177 | 🌐 Elixir | 📅 2024-02-15
+* [Papercups](https://github.com/papercups-io/papercups) ⭐ 6,119 | 🐛 177 | 🌐 Elixir | 📅 2024-02-15
 * [notabene](https://github.com/z29k/notabene) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-12 - Renders a repo's Markdown/MDX as a navigable site with anchored, Google-Docs-style comments; an agent applies them as source edits and journals the changes.
 
 ## GitHub Actions
@@ -135,7 +135,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 * [RepoLens](https://github.com/CHAPIBUNNY/repolens) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Scans a repository and regenerates architecture docs on every push, publishing to Markdown, GitHub Wiki, Notion, Confluence, or Obsidian; also ships as a CLI and MCP server.
 * [Pushpen](https://github.com/David19876543210/pushpen-action) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-29 - Generates and updates README, changelog, API docs, and onboarding guides from a repository's actual code and commit history on every push, opened as a pull request.
 * [readme-ci](https://github.com/ondraulehla/readme-ci) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-29
-* [relnote](https://github.com/loki-inu/relnote) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Generate GitHub-flavored release notes from a git range (stdlib Python CLI + Action; conventional-commit grouping).
+* [relnote](https://github.com/loki-inu/relnote) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Generate GitHub-flavored release notes from a git range (stdlib Python CLI + Action; conventional-commit grouping).
 * [constitution-lint-action](https://github.com/joeyycli/constitution-lint-action) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-30 Lints a CLAUDE.md-style AI agent constitution file for structural completeness (mission statement, hard rules, escalation procedures, spending limits).
 * [DocPulse](https://github.com/YoniRaviv/DocPulse) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-06-14
 * [docproof](https://github.com/marketplace/actions/docproof-documentation-check) - Fails a build when documentation contradicts the repository, and reports what share of the documentation it read.
@@ -160,10 +160,10 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Knowledge Base
 
-* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 716 | 🐛 122 | 🌐 Go | 📅 2026-11-30 - Self-hosted team wiki with live Prometheus and SQL charts inside pages and pull-request-style reviews.
-* [wiki](https://github.com/plasma-ai/wiki) ⭐ 108 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - Indexed Markdown knowledge bases for agents, with deterministic indexes, scoped retrieval, linting, and merge handling for parallel edits.
-* [Folio Wiki](https://github.com/evergreen-it-dev/folio) ⭐ 104 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Open-source, self-hosted team wiki that stores every page as a Markdown file in a Git repository, with a built-in MCP server.
-* [reqlan](https://github.com/littletuna4/reqlan) ⭐ 10 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-19 - Semantic requirements as code: a graph of named ideas your agents can search, link, reuse, test and maintain.
+* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 717 | 🐛 126 | 🌐 Go | 📅 2026-12-01 - Self-hosted team wiki with live Prometheus and SQL charts inside pages and pull-request-style reviews.
+* [wiki](https://github.com/plasma-ai/wiki) ⭐ 108 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Indexed Markdown knowledge bases for agents, with deterministic indexes, scoped retrieval, linting, and merge handling for parallel edits.
+* [Folio Wiki](https://github.com/evergreen-it-dev/folio) ⭐ 105 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Open-source, self-hosted team wiki that stores every page as a Markdown file in a Git repository, with a built-in MCP server.
+* [reqlan](https://github.com/littletuna4/reqlan) ⭐ 10 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-19 - Semantic requirements as code: a graph of named ideas your agents can search, link, reuse, test and maintain.
 * [Carbon Forge](https://carbonforge.dev/) - Hosted record where pages, files and code live together and land in one changeset, so a code change and the page that documents it are written together or not at all; people and agents edit it through the same tools, including over MCP.
 * [Codexum](https://codexum.ai/) - Hosted team wiki with live co-editing, comments, version history and meaning-based search; selected spaces can be published as a public docs site or help center, and AI tools can read and edit it over MCP.
 * [Document360](https://document360.com/)
@@ -174,7 +174,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Mockup
 
-* [Animockup](https://github.com/alyssaxuu/animockup) ⭐ 1,941 | 🐛 3 | 🌐 JavaScript | 📅 2022-07-02
+* [Animockup](https://github.com/alyssaxuu/animockup) ⭐ 1,942 | 🐛 3 | 🌐 JavaScript | 📅 2022-07-02
 * [Drawbly](https://drawbly.com/) - Browser canvas for rough technical diagrams with editable text and credited PNG export.
 * [Excalidraw](https://excalidraw.com/)
 * [Markmap](https://markmap.js.org/)
@@ -182,12 +182,12 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ## Quality Assurance
 
 * [Alex](https://github.com/get-alex/alex) ⭐ 5,111 | 🐛 28 | 🌐 JavaScript | 📅 2024-11-27
-* [lychee](https://github.com/lycheeverse/lychee) ⭐ 4,170 | 🐛 83 | 🌐 Rust | 📅 2026-11-30
+* [lychee](https://github.com/lycheeverse/lychee) ⭐ 4,172 | 🐛 84 | 🌐 Rust | 📅 2026-11-30
 * [case-police](https://github.com/antfu/case-police) ⭐ 1,423 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-25
 * [brok](https://github.com/smallhadroncollider/brok) ⭐ 420 | 🐛 12 | 🌐 Haskell | 📅 2023-03-06
 * [HtmlTest](https://github.com/wjdp/htmltest) ⭐ 379 | 🐛 81 | 🌐 HTML | 📅 2025-01-20
 * [seiso](https://github.com/scarletkc/seiso) ⭐ 196 | 🐛 18 | 🌐 Rust | 📅 2026-10-13 - Markdown convention and linter for project docs written by AI and read by humans and agents. Checks document kinds, local links, facts restated across pages, values that go stale such as versions, and conversation remnants left in the page.
-* [Doc Detective](https://github.com/doc-detective/doc-detective) ⭐ 140 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-30
+* [Doc Detective](https://github.com/doc-detective/doc-detective) ⭐ 140 | 🐛 129 | 🌐 TypeScript | 📅 2026-12-01
 * [Linkspector](https://github.com/UmbrellaDocs/linkspector) ⭐ 93 | 🐛 15 | 🌐 JavaScript | 📅 2026-10-21
 * [InnovationEngine](https://github.com/Azure/InnovationEngine) ⭐ 40 | 🐛 50 | 🌐 Go | 📅 2026-08-31
 * [Rules example](https://github.com/cisco-open/inclusive-language/blob/main/cisco-rules.yaml) ⭐ 24 | 🐛 4 | 🌐 Python | 📅 2025-04-28
@@ -244,18 +244,18 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ## Screencast
 
 * [Kap](https://github.com/wulkano/kap) ⭐ 19,442 | 🐛 263 | 🌐 TypeScript | 📅 2024-11-12 (macOS)
-* [Screenity](https://github.com/alyssaxuu/screenity) ⭐ 19,017 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-25
-* [Terminalizer](https://github.com/faressoft/terminalizer) ⭐ 16,171 | 🐛 107 | 🌐 JavaScript | 📅 2024-08-29
+* [Screenity](https://github.com/alyssaxuu/screenity) ⭐ 19,021 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-25
+* [Terminalizer](https://github.com/faressoft/terminalizer) ⭐ 16,170 | 🐛 107 | 🌐 JavaScript | 📅 2024-08-29
 * [Peek](https://github.com/phw/peek) ⚠️ Archived
-* [Editly](https://github.com/mifi/editly) ⭐ 5,661 | 🐛 81 | 🌐 TypeScript | 📅 2025-05-12
+* [Editly](https://github.com/mifi/editly) ⭐ 5,665 | 🐛 81 | 🌐 TypeScript | 📅 2025-05-12
 * [Asciinema](https://asciinema.org/)
 * [Codio](https://present.readthedocs.io/en/latest/codio.html)
 * [Shotnix](https://shotnix.com/) (macOS)
 
 ## Screenshot
 
-* [Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,772 | 🐛 762 | 🌐 C++ | 📅 2026-11-23
-* [shot-scraper](https://github.com/simonw/shot-scraper) ⭐ 2,619 | 🐛 63 | 🌐 Python | 📅 2026-10-14
+* [Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,786 | 🐛 757 | 🌐 C++ | 📅 2026-12-01
+* [shot-scraper](https://github.com/simonw/shot-scraper) ⭐ 2,620 | 🐛 64 | 🌐 Python | 📅 2026-10-14
 * [Heroshot](https://github.com/omachala/heroshot) ⭐ 78 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-28
 * [ItsPaint](https://github.com/joshlin2201/itspaint) ⭐ 76 | 🐛 11 | 🌐 Swift | 📅 2026-11-25 (macOS)
 * [Allscreenshots](https://allscreenshots.com/) - Hosted screenshot API for capturing web pages and docs as PNG, JPEG, WebP or PDF, with a free plan and a MkDocs plugin for generating OpenGraph images.
@@ -266,9 +266,9 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Site Generators
 
-* [mdBook](https://github.com/rust-lang/mdBook) ⭐ 22,338 | 🐛 634 | 🌐 Rust | 📅 2026-11-26
-* [Nextra](https://github.com/shuding/nextra) ⭐ 13,952 | 🐛 321 | 🌐 TypeScript | 📅 2026-07-31
-* [Quartz](https://github.com/jackyzha0/quartz) ⭐ 13,646 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-30
+* [mdBook](https://github.com/rust-lang/mdBook) ⭐ 22,344 | 🐛 633 | 🌐 Rust | 📅 2026-12-01
+* [Nextra](https://github.com/shuding/nextra) ⭐ 13,954 | 🐛 321 | 🌐 TypeScript | 📅 2026-07-31
+* [Quartz](https://github.com/jackyzha0/quartz) ⭐ 13,651 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-01
 * [Log4brains](https://github.com/thomvaill/log4brains) ⭐ 1,616 | 🐛 57 | 🌐 TypeScript | 📅 2024-12-17
 * [VuePress](https://github.com/wevm/vocs/) ⭐ 1,570 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-23
 * [Portray](https://github.com/timothycrosley/portray) ⭐ 861 | 🐛 32 | 🌐 Python | 📅 2023-09-19
@@ -325,14 +325,14 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ### Sphinx Extensions
 
 * [consoletest](https://github.com/intel/dffml/blob/master/dffml/util/testing/consoletest/README.md) ⚠️ Archived
-* [Sphinx Substitution Extensions](https://github.com/adamtheturtle/sphinx-substitution-extensions) ⭐ 41 | 🐛 0 | 🌐 Python | 📅 2026-11-30
+* [Sphinx Substitution Extensions](https://github.com/adamtheturtle/sphinx-substitution-extensions) ⭐ 41 | 🐛 0 | 🌐 Python | 📅 2026-12-01
 * [Contentui](https://github.com/ulrobix/sphinxcontrib-contentui) ⭐ 13 | 🐛 10 | 🌐 Python | 📅 2023-02-07
 * [MyST](https://myst-parser.readthedocs.io/en/latest/using/intro.html)
 * [sphinx-design](https://sphinx-design.readthedocs.io/en/latest/)
 
 ### Sphinx Themes
 
-* [Furo](https://github.com/pradyunsg/furo) ⭐ 3,643 | 🐛 54 | 🌐 Sass | 📅 2026-11-23
+* [Furo](https://github.com/pradyunsg/furo) ⭐ 3,643 | 🐛 54 | 🌐 Sass | 📅 2026-12-01
 * [Sphinx Themes](https://sphinx-themes.org/)
 * [The Sphinx Book Theme](https://sphinx-book-theme.readthedocs.io/en/latest/)
 
@@ -342,7 +342,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Style Guides
 
-* [GitHub](https://github.com/github/docs/blob/main/contributing/content-style-guide.md#content-style-guide-for-github-docs-) ⭐ 21,590 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-30
+* [GitHub](https://github.com/github/docs/blob/main/contributing/content-style-guide.md#content-style-guide-for-github-docs-) ⭐ 21,602 | 🐛 58 | 🌐 TypeScript | 📅 2026-12-01
 * [Aiven](https://github.com/aiven/devportal/blob/main/CONTRIBUTING.rst#style-guide) ⚠️ Archived
 * [Developer Style Guide](https://github.com/lornajane/developer-style-guide) ⭐ 19 | 🐛 0 | 📅 2023-12-30
 * [Rackspace](https://github.com/rackerlabs/docs-style-guide/tree/master/style-guide) ⚠️ Archived
@@ -383,14 +383,14 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Tool Collection
 
-* [Playwright](https://github.com/microsoft/playwright) ⭐ 101,416 | 🐛 87 | 🌐 TypeScript | 📅 2026-11-30
-* [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,079 | 🐛 270 | 🌐 JavaScript | 📅 2024-07-28
-* [Driver.js](https://github.com/kamranahmedse/driver.js) ⭐ 27,322 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-14
-* [Shepherd](https://github.com/shipshapecode/shepherd) ⭐ 13,842 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-23
-* [adr-tools](https://github.com/npryce/adr-tools) ⭐ 5,793 | 🐛 70 | 🌐 Shell | 📅 2024-04-25
-* [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) ⭐ 951 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-16 - Self-updating repository wiki for AI coding agents that tracks project conversations and context locally in the repo.
+* [Playwright](https://github.com/microsoft/playwright) ⭐ 101,540 | 🐛 66 | 🌐 TypeScript | 📅 2026-12-02
+* [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,090 | 🐛 269 | 🌐 JavaScript | 📅 2024-07-28
+* [Driver.js](https://github.com/kamranahmedse/driver.js) ⭐ 27,328 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-14
+* [Shepherd](https://github.com/shipshapecode/shepherd) ⭐ 13,841 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-23
+* [adr-tools](https://github.com/npryce/adr-tools) ⭐ 5,794 | 🐛 70 | 🌐 Shell | 📅 2024-04-25
+* [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) ⭐ 952 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-16 - Self-updating repository wiki for AI coding agents that tracks project conversations and context locally in the repo.
 * [docToolchain](https://github.com/doctoolchain/doctoolchain) ⭐ 878 | 🐛 311 | 🌐 Groovy | 📅 2026-11-28
-* [rstcheck](https://github.com/myint/rstcheck) ⭐ 259 | 🐛 7 | 🌐 Python | 📅 2026-11-23
+* [rstcheck](https://github.com/myint/rstcheck) ⭐ 259 | 🐛 7 | 🌐 Python | 📅 2026-11-30
 * [Tools for Technical Writers](https://github.com/heyawhite/tech-writing-tools) ⭐ 240 | 🐛 8 | 📅 2025-02-26
 * [markdown-doctest](https://github.com/Widdershin/markdown-doctest) ⭐ 171 | 🐛 13 | 🌐 TypeScript | 📅 2020-10-07
 * [Pocket Marketing List](https://github.com/rubymorillo/pocket-marketing-tech-list) ⭐ 163 | 🐛 1 | 📅 2023-09-16
@@ -436,10 +436,10 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Viewer
 
-* [Glow - Render Markdown on the CLI](https://github.com/charmbracelet/glow) ⭐ 28,265 | 🐛 276 | 🌐 Go | 📅 2026-11-30
-* [Glim](https://github.com/NeoPanic/Glim) ⭐ 51 | 🐛 20 | 🌐 Rust | 📅 2026-11-30 - Mac Markdown viewer with Mermaid diagrams, LaTeX formulas and basic source editing.
+* [Glow - Render Markdown on the CLI](https://github.com/charmbracelet/glow) ⭐ 28,284 | 🐛 274 | 🌐 Go | 📅 2026-12-01
+* [Glim](https://github.com/NeoPanic/Glim) ⭐ 52 | 🐛 20 | 🌐 Rust | 📅 2026-12-02 - Mac Markdown viewer with Mermaid diagrams, LaTeX formulas and basic source editing.
 * [mdv](https://github.com/xrfang/mdv/) ⭐ 20 | 🐛 5 | 🌐 JavaScript | 📅 2025-08-06
-* [Skim](https://github.com/skim-md/skim) ⭐ 16 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-24 - Browser extension that renders local and online Markdown files with live reload, KaTeX math and Mermaid diagrams.
+* [Skim](https://github.com/skim-md/skim) ⭐ 17 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-24 - Browser extension that renders local and online Markdown files with live reload, KaTeX math and Mermaid diagrams.
 * [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram support, QuickLook extension, and syntax highlighting for 190+ languages.
 
 ## Watching
@@ -454,4 +454,4 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
